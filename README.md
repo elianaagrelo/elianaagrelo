@@ -1,5 +1,6 @@
 
-![Eliana Anabel Agrelo](https://github.com/user-attachments/assets/d5f7e7df-2019-46f6-b980-566eeb2f7a8e)
+
+![Eliana Anabel Agrelo (1)](https://github.com/user-attachments/assets/8244460c-f1ed-4804-a593-9bf39f5701cb)
 
 ## About me !
 Aspiring software developer with a solid foundation in Python. Frontend-oriented, with an interest in data analysis, automation, and systems design.
